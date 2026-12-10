@@ -10,7 +10,7 @@ I am a Data Scientist & Data/Business Analyst with a Postgraduate Degree in Arti
 
 🚀 Featured Production Project
 
-🎯 CVLoom — Context-Aware ATS Resume Calibrator
+🎯 CVLoom Context-Aware ATS Resume Calibrator
 
 An end-to-end NLP & GenAI web application that parses candidate resumes, extracts high-priority Applicant Tracking System (ATS) keywords from job descriptions, and calibrates experience bullets in place—exporting executive-formatted .docx resumes.
 • Tech Stack: Python · Streamlit · Google Gemini API · Pydantic · PyMuPDF · python-docx
