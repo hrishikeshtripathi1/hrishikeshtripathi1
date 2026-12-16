@@ -25,7 +25,7 @@ An end-to-end NLP & GenAI web application that parses candidate resumes, extract
 
 🎓 Education
 
-• Postgraduate Certificate in Artificial Intelligence & Machine Learning — Lambton College, Toronto, ON
+• Postgraduate in Artificial Intelligence & Machine Learning — Lambton College, Toronto, ON
 • Bachelor of Science in Information Technology — University of Mumbai, Mumbai, India
 
 📫 Let's Connect
