@@ -4,7 +4,7 @@
 ### Data Scientist Associate | Data & Business Analyst | Applied AI/ML Developer
 **🚀 Python • SQL • Machine Learning • GenAI & LLMs • Power BI • ETL Pipelines**
 
-*Bridging the gap between raw data and executive decision-making through predictive models, automated ETL pipelines, and structured GenAI workflows.*
+*Bridging the gap between raw data and executive decision-making through predictive models, automated ETL pipelines, and structured workflows.*
 
 **[🔗 LinkedIn](https://www.linkedin.com/in/hrishikeshtripathi/) • [💻 GitHub](https://github.com/hrishikeshtripathi1) • [🚀 CVLoom Live Demo](https://cvloom-ats-calibrator-ceku3soece7hsgkfefssbm.streamlit.app/) • [✉️ Email](mailto:hrishikesh309998@gmail.com)**
 
