@@ -6,7 +6,7 @@
 
 *Bridging the gap between raw data and executive decision-making through predictive models, automated ETL pipelines, and structured GenAI workflows.*
 
-**[🔗 LinkedIn](https://linkedin.com) • [💻 GitHub](https://github.com) • [🚀 CVLoom Live Demo](https://streamlit.app) • [✉️ Email](mailto:hrishikesh309998@gmail.com)**
+**[🔗 LinkedIn](https://www.linkedin.com/in/hrishikeshtripathi/) • [💻 GitHub](https://github.com) • [🚀 CVLoom Live Demo](https://cvloom-ats-calibrator-ceku3soece7hsgkfefssbm.streamlit.app/)) • [✉️ Email](mailto:hrishikesh309998@gmail.com)**
 
 </div>
 
@@ -17,7 +17,7 @@
 - 🔭 **Data Scientist Associate** with a Postgraduate Degree in **Artificial Intelligence & Machine Learning** (Lambton College) and a B.Sc. in **Information Technology** (University of Mumbai).
 - 🚀 Specialist in **Predictive Modeling**, **Statistical Analysis**, **Customer Analytics**, and **Automated ETL Pipelines**.
 - 📈 Proven track record delivering measurable financial impact—reconciling **\$2M+ annual transaction portfolios**, auditing POS pricing integrity, and cutting reporting turnaround times by **up to 50%**.
-- 🤖 Creator of **[CVLoom](https://streamlit.app)**, an AI-powered ATS Resume Calibration Engine built with **Google Gemini API, Pydantic, and Streamlit**.
+- 🤖 Creator of **[CVLoom](https://cvloom-ats-calibrator-ceku3soece7hsgkfefssbm.streamlit.app/)**, an AI-powered ATS Resume Calibration Engine built with **Google Gemini API, Pydantic, and Streamlit**.
 - 📊 Skilled in translating complex datasets into interactive **Power BI & Tableau** executive dashboards.
 - 🏅 Certified in **SQL (Basic & Intermediate)** via HackerRank and **Data Engineering** via IBM.
 
