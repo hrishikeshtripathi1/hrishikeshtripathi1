@@ -4,7 +4,7 @@
 ### Data Scientist Associate | Data & Business Analyst | Applied AI/ML Developer
 **🚀 Python • SQL • Machine Learning • GenAI & LLMs • Power BI • ETL Pipelines**
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+[![Typing SVG](https://demolab.com)](https://git.io/typing-svg)
 
 </div>
 
