@@ -109,7 +109,7 @@
 </td>
 <td width="50%" valign="top">
 
-#### 🚀 [CVLoom — AI ATS Resume Calibration Engine](https://streamlit.app)
+#### 🚀 [CVLoom — AI ATS Resume Calibration Engine](https://cvloom-ats-calibrator-ceku3soece7hsgkfefssbm.streamlit.app/)
 End-to-end NLP & GenAI analytics application that calibrates resumes to target job descriptions without breaking original layouts.
 
 - ✅ **100% resume parsing accuracy** via PyMuPDF
@@ -120,7 +120,7 @@ End-to-end NLP & GenAI analytics application that calibrates resumes to target j
 
 **Tech Stack:** `Python` • `Streamlit` • `Google Gemini API` • `Pydantic` • `PyMuPDF` • `python-docx` • `fpdf2`
 
-**[👉 Try the Live App Here](https://streamlit.app)**
+**[👉 Try the Live App Here](https://cvloom-ats-calibrator-ceku3soece7hsgkfefssbm.streamlit.app/)**
 
 </td>
 </tr>
@@ -147,7 +147,7 @@ Applied GenAI & LLM Apps    ████████████████░�
 
 #### ⚡ Hiring Manager Snapshot & Active Focus
 - 💼 **Open to Roles:** Data Scientist, Data Analyst, Business Analyst & Applied AI/ML Engineer
-- 🏗️ **Featured Production App:** [CVLoom ATS Calibration Engine](https://streamlit.app)
+- 🏗️ **Featured Production App:** [CVLoom ATS Calibration Engine](https://cvloom-ats-calibrator-ceku3soece7hsgkfefssbm.streamlit.app/)
 - 📐 **AI Architecture:** Structured LLM Outputs (`Pydantic` + `Gemini`) & Deterministic NLP
 - 📊 **Analytics & BI:** Predictive Forecasting (`Prophet`), SQL Warehousing & Power BI KPIs
 
@@ -163,7 +163,7 @@ Applied GenAI & LLM Apps    ████████████████░�
 
 <div align="center">
 
-**[🔗 Connect on LinkedIn](https://linkedin.com)** &nbsp;|&nbsp; **[💻 Follow on GitHub](https://github.com)** &nbsp;|&nbsp; **[✉️ Send an Email](mailto:hrishikesh309998@gmail.com)**
+**[🔗 Connect on LinkedIn](https://www.linkedin.com/in/hrishikeshtripathi/)** &nbsp;|&nbsp; **[💻 Follow on GitHub](https://github.com/hrishikeshtripathi1)** &nbsp;|&nbsp; **[✉️ Send an Email](mailto:hrishikesh309998@gmail.com)**
 
 ⭐ **If you find my data science & GenAI work useful, consider starring and following my repositories!**
 
